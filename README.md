@@ -1,4 +1,4 @@
-# V2rayX Free - 11月26日19.1M/S|免费SSR节点/V2ray节点/Singbox节点/Shadowrocket节点/Clash节点节点推荐，VPN节点购买推荐  更新时间 2026-11-26 08:13:53
+# V2rayX Free - 12月3日20.2M/S|免费Singbox节点/Clash节点/V2ray节点/SSR节点/Shadowrocket节点节点推荐，VPN节点购买推荐  更新时间 2026-12-03 10:26:03
 所有免费clash节点都爬取自网络，请勿用于非法用途 。节点地址：<a href="https://v2rayxfree.github.io" target="_blank">点击跳转</a>
 
 ## clash使用教程：
@@ -9,23 +9,23 @@
 
 ### 免费Clash节点订阅链接
 
-- https://v2rayxfree.github.io/uploads/2026/11/0-20261126.yaml
-- https://v2rayxfree.github.io/uploads/2026/11/1-20261126.yaml
-- https://v2rayxfree.github.io/uploads/2026/11/2-20261126.yaml
-- https://v2rayxfree.github.io/uploads/2026/11/3-20261126.yaml
-- https://v2rayxfree.github.io/uploads/2026/11/4-20261126.yaml
+- https://v2rayxfree.github.io/uploads/2026/12/0-20261203.yaml
+- https://v2rayxfree.github.io/uploads/2026/12/1-20261203.yaml
+- https://v2rayxfree.github.io/uploads/2026/12/2-20261203.yaml
+- https://v2rayxfree.github.io/uploads/2026/12/3-20261203.yaml
+- https://v2rayxfree.github.io/uploads/2026/12/4-20261203.yaml
 
 ### 免费V2ray节点订阅链接
 
-- https://v2rayxfree.github.io/uploads/2026/11/0-20261126.txt
-- https://v2rayxfree.github.io/uploads/2026/11/1-20261126.txt
-- https://v2rayxfree.github.io/uploads/2026/11/2-20261126.txt
-- https://v2rayxfree.github.io/uploads/2026/11/3-20261126.txt
-- https://v2rayxfree.github.io/uploads/2026/11/4-20261126.txt
+- https://v2rayxfree.github.io/uploads/2026/12/0-20261203.txt
+- https://v2rayxfree.github.io/uploads/2026/12/1-20261203.txt
+- https://v2rayxfree.github.io/uploads/2026/12/2-20261203.txt
+- https://v2rayxfree.github.io/uploads/2026/12/3-20261203.txt
+- https://v2rayxfree.github.io/uploads/2026/12/4-20261203.txt
 
 ### 免费Sing-box节点订阅链接
 
-- https://v2rayxfree.github.io/uploads/2026/11/20261126.json
+- https://v2rayxfree.github.io/uploads/2026/12/20261203.json
 
 ## 更多Clash节点订阅 ：
 
